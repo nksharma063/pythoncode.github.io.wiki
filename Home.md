@@ -6,8 +6,8 @@
 
 #### We will create one different .py files and app.py file and try to complete the graded assignment for usage. 
 
-#`_Password check_`
-##We have passed multiple if statement to check the condition give as per required Document, user can pass string which should contain digit, special character which is included in `string.punctuation` method, it should contain one upper and one lower.
+<h1><b>`_Password check_`</b></h1>
+#### We have passed multiple if statement to check the condition give as per required Document, user can pass string which should contain digit, special character which is included in `_string.punctuation_` method, it should contain one upper and one lower.
 
 #`_CPU check_`
 ## we have imported WMI library which is the closes to windows OS, put some filter such as if os is windows then it will convert the current directory to forward slash using '//', it will show us the value of utilization till interrupted by the user.
